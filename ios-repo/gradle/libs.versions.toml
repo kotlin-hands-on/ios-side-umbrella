@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.3.20"
+kotlin = "2.5.0"
 feature-a = "1.0.0"
 feature-b = "1.0.0"
 

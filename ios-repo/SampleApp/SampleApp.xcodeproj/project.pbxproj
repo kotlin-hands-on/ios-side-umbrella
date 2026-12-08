@@ -147,9 +147,6 @@
 			name = "Embed KMP Umbrella Framework";
 			outputFileListPaths = (
 			);
-			outputPaths = (
-				"$(SRCROOT)/../umbrella/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)/umbrella.framework/umbrella",
-			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "cd \"$SRCROOT/../\"\n./gradlew :umbrella:embedAndSignAppleFrameworkForXcode\n";
@@ -293,6 +290,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"SampleApp/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(SRCROOT)/../umbrella/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)",
@@ -326,6 +324,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"SampleApp/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(SRCROOT)/../umbrella/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)",
